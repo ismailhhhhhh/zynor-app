@@ -1,1 +1,1 @@
-# zynor-app
+# zynor-ai
